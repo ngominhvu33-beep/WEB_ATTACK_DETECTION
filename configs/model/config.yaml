@@ -1,0 +1,9 @@
+# Cau hinh mo hinh phan loai
+model:
+  algorithm: CatBoostClassifier
+  # Duong dan tu thu muc goc du an; file model se duoc tao sau khi huan luyen
+  artifact_path: artifacts/models/catboost.cbm
+  # Dien danh sach dac trung sau khi chot quy trinh trich xuat dac trung
+  features: []
+  # Chua dat nguong phan loai; can xac dinh bang thuc nghiem va danh gia
+  classification_threshold: null

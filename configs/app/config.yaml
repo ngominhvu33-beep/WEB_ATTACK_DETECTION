@@ -1,0 +1,16 @@
+# Cau hinh chung cua ung dung
+app:
+  name: WEB_ATTACK_DETECTION
+  # Moi truong chay: development, testing hoac production
+  environment: development
+
+# Dia chi lang nghe cua API
+api:
+  host: 127.0.0.1
+  port: 8000
+
+# Cau hinh ghi log
+logging:
+  level: INFO
+  output: console
+  format: "%(asctime)s %(levelname)s %(name)s %(message)s"

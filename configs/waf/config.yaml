@@ -1,0 +1,13 @@
+# Cau hinh WAF co the dieu chinh ma khong can sua ma nguon
+modsecurity:
+  enabled: true
+  # DetectionOnly chi ghi nhan, khong chan request
+  engine_mode: DetectionOnly
+  owasp_crs:
+    enabled: true
+    # Xac dinh phien ban CRS khi chon ban cai dat
+    version: null
+    # Nguong CRS chua duoc hieu chinh qua thuc nghiem
+    anomaly_threshold:
+      inbound: null
+      outbound: null

@@ -1,0 +1,20 @@
+# Cau hinh giam sat bien dong bang CUSUM
+monitoring:
+  algorithm: CUSUM
+  # Cua so tinh toan; can xac dinh kich thuoc qua thuc nghiem
+  window:
+    size: null
+    unit: requests
+  # Nguon va khoang thoi gian baseline can duoc xac dinh tu du lieu thuc
+  baseline:
+    source: null
+    period: null
+  # Tham so CUSUM chua hieu chinh; can xac dinh qua thuc nghiem
+  parameters:
+    k: null
+    h: null
+  # Chua bat canh bao khi tham so va kenh gui chua duoc cau hinh
+  alerts:
+    enabled: false
+    trigger: cusum_threshold_exceeded
+    destination: null
